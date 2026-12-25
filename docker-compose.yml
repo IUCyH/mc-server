@@ -17,9 +17,10 @@ services:
       EULA: "true"
       TYPE: "FABRIC"
       VERSION: "26.3"
-      MEMORY: "4G"
+      MEMORY: "6G"
       MODRINTH_PROJECTS: |
         fabric-api
+        servercore
         ferrite-core
         async:alpha+
         lithium
