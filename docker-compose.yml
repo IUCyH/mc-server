@@ -20,7 +20,7 @@ services:
       MEMORY: "6G"
       MODRINTH_PROJECTS: |
         fabric-api
-        servercore
+        modernfix-mvus
         ferrite-core
         async:alpha+
         lithium
